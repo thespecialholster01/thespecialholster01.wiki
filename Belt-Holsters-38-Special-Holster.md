@@ -1,4 +1,4 @@
-The belt holster-38 special holster is the oldest model for carrying various types of pistols. Its location is the belt or the intra-abdominal side (behind the belt). It is located at an angle, in a horizontal, vertical position about 38 special holster.
+The belt holster-38 special holster is the oldest model for carrying various types of pistols. Its location is the belt or the intra-abdominal side (behind the belt). It is located at an angle, in a horizontal, vertical position  about 38 special holster.
 
 **Types of Holsters**
 This type of carrying allows you to simply and easily carry, remove the weapon. They are conventionally divided into several types:
